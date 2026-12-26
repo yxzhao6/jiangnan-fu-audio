@@ -4,9 +4,9 @@
   "sourceCommit": "2ccfcd346867ec8ed541a68ab32c9ff3304491a9",
   "cdnRepo": "https://github.com/yxzhao6/jiangnan-fu-audio",
   "pathBase": "relative to public/",
-  "fileCount": 18,
-  "totalBytes": 138519894,
-  "totalMB": 132.103,
+  "fileCount": 22,
+  "totalBytes": 154126987,
+  "totalMB": 146.987,
   "jsdelivrFileCapMB": 20,
   "warnAtMB": 18,
   "files": [
@@ -117,6 +117,30 @@
       "bytes": 4895181,
       "mb": 4.668,
       "sha256": "92cbb92eb054b10ac3a305470fe0f94315023d9de5c3d5a4920c8d1d652ee2a2"
+    },
+    {
+      "path": "works/beishan-yiwen/beishan-yiwen.mp3",
+      "bytes": 5656284,
+      "mb": 5.394,
+      "sha256": "924a86830a9b6df522134f44ca0e6141e2f4341d8ce827e6c548e15c2eec5bb9"
+    },
+    {
+      "path": "works/dai-li-jingye-xiwen/dai-li-jingye-xiwen.mp3",
+      "bytes": 3639790,
+      "mb": 3.471,
+      "sha256": "87230df13b5230e002e9f7e14bbb8cf9574aa0a17ed04b6b5ebcc1af81aca74c"
+    },
+    {
+      "path": "works/epang-gong-fu/epang-gong-fu.mp3",
+      "bytes": 4722563,
+      "mb": 4.504,
+      "sha256": "9e37c99fd9f63167121f58bdc58c2771be67c62900d526c32ef1a33f3925b9ae"
+    },
+    {
+      "path": "works/yu-zhu-yuansi-shu/yu-zhu-yuansi-shu.mp3",
+      "bytes": 1588456,
+      "mb": 1.515,
+      "sha256": "ed86887d313853450f0b15a8645d9f3b23168a15a92f97b9036568843c9d0283"
     }
   ]
 }
