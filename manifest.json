@@ -1,0 +1,122 @@
+{
+  "sourceRepo": "yxzhao/jiangnan-fu",
+  "sourceBranch": "main",
+  "sourceCommit": "2ccfcd346867ec8ed541a68ab32c9ff3304491a9",
+  "cdnRepo": "https://github.com/yxzhao6/jiangnan-fu-audio",
+  "pathBase": "relative to public/",
+  "fileCount": 18,
+  "totalBytes": 138519894,
+  "totalMB": 132.103,
+  "jsdelivrFileCapMB": 20,
+  "warnAtMB": 18,
+  "files": [
+    {
+      "path": "__cursor/assets/bgm-erhu.mp3",
+      "bytes": 3020322,
+      "mb": 2.88,
+      "sha256": "4333c0c1337440d96b74448e97fbe24d8b5d38c8490c6573a7520724f72651b6"
+    },
+    {
+      "path": "__cursor/assets/bgm-guqin.mp3",
+      "bytes": 3501497,
+      "mb": 3.339,
+      "sha256": "a89a325f16ef40f55035ec16e583f4849cb73d7b1874fe7ed782bc4690f1bd46"
+    },
+    {
+      "path": "__cursor/assets/bgm-orig.mp3",
+      "bytes": 17908549,
+      "mb": 17.079,
+      "sha256": "12fb4c758c2fdb6274c03246194f36d547bd15650bb25517d9122475ed724a2c"
+    },
+    {
+      "path": "__cursor/assets/bgm-shakuhachi.mp3",
+      "bytes": 3751489,
+      "mb": 3.578,
+      "sha256": "afacc8e81311ad073ceefc334649ecdf72d7df05ac04dcd3bab25a406f800236"
+    },
+    {
+      "path": "__cursor/assets/bgm-xiao.mp3",
+      "bytes": 357660,
+      "mb": 0.341,
+      "sha256": "811b69a25d80eecd3780474f3c75a768024821f02d748ab5102b8233f1ac9e9a"
+    },
+    {
+      "path": "__cursor/assets/songduke-ai-jiangnan-fu-vocals.mp3",
+      "bytes": 22385742,
+      "mb": 21.349,
+      "sha256": "0135edb472e5e2bfc842b91cad9c5022923438c1bc84300aa567164021d03661"
+    },
+    {
+      "path": "__cursor/assets/songduke-ai-jiangnan-fu.mp3",
+      "bytes": 17908775,
+      "mb": 17.079,
+      "sha256": "eb836b0187de73e6b3c76f8a98e15d14f0c2797b83b3d9902521175bf1d9228b"
+    },
+    {
+      "path": "works/bie-fu/bie-fu.mp3",
+      "bytes": 4786610,
+      "mb": 4.565,
+      "sha256": "a4a16ffde4a5332bca6fd6bc0fa39e6efcbaf938f612cdd5612ac380b0fc0501"
+    },
+    {
+      "path": "works/minimal-classic/recitation.mp3",
+      "bytes": 96801,
+      "mb": 0.092,
+      "sha256": "496d8fbe4b1f5dc82dd7ecd9022ece470d3f228776330837a8e7c0840b4b413d"
+    },
+    {
+      "path": "works/tengwangge/masters/fang-ming.mp3",
+      "bytes": 6994590,
+      "mb": 6.671,
+      "sha256": "e21eb64545adf2ae6fbba75c592eb47398c38581409836822d92f6ca981bac22"
+    },
+    {
+      "path": "works/tengwangge/masters/li-cangmao.mp3",
+      "bytes": 6676523,
+      "mb": 6.367,
+      "sha256": "0194b8cd6ab41e48f24bb16bfdb618d62977bbd57e2f07642df9d5dd318462be"
+    },
+    {
+      "path": "works/tengwangge/masters/qu-xianhe.mp3",
+      "bytes": 8034054,
+      "mb": 7.662,
+      "sha256": "2b472c61dae85961c8b82a4841d96a78ee03519f67e1199487fb7424491fb117"
+    },
+    {
+      "path": "works/tengwangge/masters/sun-daolin.mp3",
+      "bytes": 6426165,
+      "mb": 6.128,
+      "sha256": "25f30cf3e33ba8add4d5b0cfa0ff05e307f488fc024676b6dee4c2816f9103c5"
+    },
+    {
+      "path": "works/tengwangge/masters/you-shan.mp3",
+      "bytes": 6471305,
+      "mb": 6.172,
+      "sha256": "e1cc9c020cb8494665b089443ae7d40a052538989baacf0180412fbd64faee47"
+    },
+    {
+      "path": "works/tengwangge/tengwangge-bgm-orig.mp3",
+      "bytes": 8434877,
+      "mb": 8.044,
+      "sha256": "11a94f28f05d00f4ca3ac24b4e0300696139a05e3238dcda0657cfd7f6c5fdbb"
+    },
+    {
+      "path": "works/tengwangge/tengwangge-vocals.mp3",
+      "bytes": 8434877,
+      "mb": 8.044,
+      "sha256": "6c5e910ac1055503fcb1813c9fdca0fa1a2f6f89e8ffb3769efbad96658af790"
+    },
+    {
+      "path": "works/tengwangge/tengwangge.mp3",
+      "bytes": 8434877,
+      "mb": 8.044,
+      "sha256": "47cd411c35f5e59c03fbc1b8bd1f1222b67d75746365d0e213a6416d41ff28e1"
+    },
+    {
+      "path": "works/yu-chen-bozhi-shu/yu-chen-bozhi-shu.mp3",
+      "bytes": 4895181,
+      "mb": 4.668,
+      "sha256": "92cbb92eb054b10ac3a305470fe0f94315023d9de5c3d5a4920c8d1d652ee2a2"
+    }
+  ]
+}
