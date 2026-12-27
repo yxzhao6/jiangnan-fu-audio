@@ -5,8 +5,8 @@
   "cdnRepo": "https://github.com/yxzhao6/jiangnan-fu-audio",
   "pathBase": "relative to public/",
   "fileCount": 22,
-  "totalBytes": 154126987,
-  "totalMB": 146.987,
+  "totalBytes": 155290069,
+  "totalMB": 148.096,
   "jsdelivrFileCapMB": 20,
   "warnAtMB": 18,
   "files": [
@@ -54,9 +54,9 @@
     },
     {
       "path": "works/bie-fu/bie-fu.mp3",
-      "bytes": 4786610,
-      "mb": 4.565,
-      "sha256": "a4a16ffde4a5332bca6fd6bc0fa39e6efcbaf938f612cdd5612ac380b0fc0501"
+      "bytes": 5949692,
+      "mb": 5.674,
+      "sha256": "447e536008f3f64cd11ee9343d379b9091eefd90aa6ee8463d3fa0a58f4c791d"
     },
     {
       "path": "works/minimal-classic/recitation.mp3",
